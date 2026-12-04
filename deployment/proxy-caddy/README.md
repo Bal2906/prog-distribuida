@@ -1,5 +1,5 @@
 ## Validar configuración
-./caddy validate --config Caddyfile
+./caddy_linux_amd64 validate --config caddyfile
 
 ## Ejecutar proxy
-./caddy run --config Caddyfile
+./caddy_linux_amd64 run --config caddyfile
